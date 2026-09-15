@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cash for Work, Digitized — GovStack Case Study by Fanamby Randriamahenintsoa</title>
+<meta name="description" content="How Group 23 redesigned Zambia's Cash for Work programme into inclusive digital public infrastructure — a GovStack Women in GovTech Challenge 2026 case study.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+
+<nav class="actnav" aria-label="Case study sections">
+  <div class="wrap">
+    <a class="actnav-brand" href="#top"><b>CFW / DIGITIZED</b> · GovStack 2026 · Group 23</a>
+    <ul class="actnav-list">
+      <li><a href="#act-01">01 Crisis</a></li>
+      <li><a href="#act-02">02 People</a></li>
+      <li><a href="#act-03">03 Solution</a></li>
+      <li><a href="#act-04">04 Build</a></li>
+      <li><a href="#act-05">05 Safeguards</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+
+<!-- ============================= HERO ============================= -->
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-stamp-row">
+      <span class="eyebrow hero-eyebrow">GovStack Women in GovTech Challenge 2026 · Group 23</span>
+    </div>
+    <h1>Cash for Work,<br><em>digitized.</em></h1>
+    <p class="hero-sub">A paper-based emergency relief programme reaches 1.5 million Zambians across 116 districts. We redesigned it end‑to‑end — registration to payment — as inclusive, interoperable digital public infrastructure.</p>
+    <div class="hero-meta">
+      <span><strong>Programme:</strong> Revised Cash for Work (R‑CFW)</span>
+      <span><strong>Country:</strong> Zambia</span>
+      <span><strong>Role:</strong> Group 23 · Fanamby Randriamahenintsoa</span>
+      <span><strong>Track:</strong> Service design → BPMN → Liquio form implementation</span>
+    </div>
+
+    <div class="stat-strip reveal">
+      <div class="stat">
+        <div class="stat-num">1.5M+</div>
+        <div class="stat-label">RESIDENTS AFFECTED BY THE 2024 DROUGHT</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">116</div>
+        <div class="stat-label">DISTRICTS — FULL NATIONAL COVERAGE</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">Weeks → 48h</div>
+        <div class="stat-label">PAYMENT TURNAROUND, AS‑IS → TO‑BE</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">8</div>
+        <div class="stat-label">GOVSTACK BUILDING BLOCKS APPLIED</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<svg class="seam seam-to-parchment" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 L0,18 L40,24 L80,10 L120,22 L160,8 L200,20 L240,6 L280,18 L320,12 L360,24 L400,10 L440,20 L480,6 L520,16 L560,22 L600,8 L640,18 L680,12 L720,24 L760,10 L800,20 L840,6 L880,18 L920,12 L960,22 L1000,8 L1040,18 L1080,12 L1120,22 L1160,10 L1200,18 L1200,40 Z"/></svg>
+
+<!-- ============================= ACT 01 — CRISIS ============================= -->
+<section class="paper-section" id="act-01">
+  <div class="wrap">
+    <div class="act-head reveal">
+      <span class="act-num">ACT 01</span>
+      <h2 class="act-title">The crisis, and the problem underneath it</h2>
+    </div>
+    <p class="act-dek reveal">On 29 February 2024, Zambia's President declared the country's drought a national emergency. The Revised Cash for Work programme was the government's answer — the right intent, delivered through a process that couldn't keep up with its own ambition.</p>
+
+    <div class="crisis-banner reveal">
+      <b>1.5M+ residents affected</b> · <b>116 districts</b> mobilised · Cash for Work became Zambia's <b>largest government‑to‑person programme</b> — run almost entirely on paper.
+    </div>
+
+    <h3 class="reveal" style="font-size:1.3rem; margin-top:8px;">Meet Bwalya Mulenga</h3>
+    <p class="lede reveal" style="margin-top:10px;">Bwalya, 34, is a subsistence farmer in rural Zambia. When the drought destroyed her crops, she didn't want a handout — she wanted to work. The R‑CFW programme offered her K600 a month for ten days of community labour: enough to feed her family and pay school fees, earned through her own effort. What she got instead was a five‑stage paper trail that made her wait, travel, and hope.</p>
+
+    <h3 class="reveal" style="font-size:1.1rem; margin-top:44px;">Bwalya's journey, mapped</h3>
+    <div class="journey-block reveal">
+      <div class="journey-controls">
+        <button class="switch" id="journeySwitch" data-state="asis" role="switch" aria-checked="false" aria-label="Toggle between As-Is and To-Be journey">
+          <span class="on" id="labelAsis">As‑Is</span>
+          <span id="labelTobe">To‑Be</span>
+          <span class="thumb" aria-hidden="true"></span>
+        </button>
+        <span class="journey-note" id="journeyNote">Six stages, as Bwalya experiences them today — paper forms, physical travel, no visibility.</span>
+      </div>
+
+      <div class="journey-track" id="journeyTrack">
+        <div class="jstage">
+          <div class="jstage-icon">📢</div>
+          <div class="jstage-title">Awareness</div>
+          <div class="jstage-mark">Word of mouth only</div>
+          <div class="jstage-text">No formal notification system. Some eligible citizens never hear the programme exists.</div>
+        </div>
+        <div class="jstage">
+          <div class="jstage-icon">📝</div>
+          <div class="jstage-title">Registration</div>
+          <div class="jstage-mark">Queues, errors, duplicates</div>
+          <div class="jstage-text">Paper forms at a community desk. Handwriting errors and duplicate enrolments go undetected.</div>
+        </div>
+        <div class="jstage">
+          <div class="jstage-icon">✅</div>
+          <div class="jstage-title">Eligibility</div>
+          <div class="jstage-mark">Manual check, days of delay</div>
+          <div class="jstage-text">NRC cross‑checked by hand against exclusion lists at the Local Authority office.</div>
+        </div>
+        <div class="jstage">
+          <div class="jstage-icon">👷</div>
+          <div class="jstage-title">Attendance</div>
+          <div class="jstage-mark">Ghost workers, falsified sheets</div>
+          <div class="jstage-text">Paper sign‑in at the worksite, with no geolocation to confirm anyone was really there.</div>
+        </div>
+        <div class="jstage">
+          <div class="jstage-icon">💸</div>
+          <div class="jstage-title">Payment</div>
+          <div class="jstage-mark">Weeks of delay, cash, no receipt</div>
+          <div class="jstage-text">Expenditure returns are physically carried to the council. Cash is handed over with no audit trail.</div>
+        </div>
+        <div class="jstage">
+          <div class="jstage-icon">⚠️</div>
+          <div class="jstage-title">Grievance</div>
+          <div class="jstage-mark">In person only, complaints lost</div>
+          <div class="jstage-text">No digital channel exists. Raising an issue means another trip, with no tracking.</div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="reveal" style="font-size:1.1rem; margin-top:52px;">Six ways the paper trail fails Bwalya</h3>
+    <div class="problem-grid reveal">
+      <div class="problem-card"><div class="problem-num">01</div><h4>Delayed payments</h4><p>Paper expenditure returns, physically transported to council offices, cause weeks or months of delay before K600 arrives.</p></div>
+      <div class="problem-card"><div class="problem-num">02</div><h4>Repeated physical trips</h4><p>Registration, the worksite, and the pay point are three separate journeys with no digital alternative or status tracking.</p></div>
+      <div class="problem-card"><div class="problem-num">03</div><h4>Manual errors &amp; duplication</h4><p>Handwritten forms produce registration errors, duplicate entries, and undetected exclusion‑list overlaps.</p></div>
+      <div class="problem-card"><div class="problem-num">04</div><h4>No transparency or tracking</h4><p>Beneficiaries can't check application status or lodge a grievance — there's no feedback mechanism at all.</p></div>
+      <div class="problem-card"><div class="problem-num">05</div><h4>Fraud &amp; cash leakage</h4><p>Ghost workers, falsified paper attendance, and cash disbursed with no audit trail — across all 116 districts.</p></div>
+      <div class="problem-card"><div class="problem-num">06</div><h4>Administrative burden</h4><p>Supervisors and finance officers manually reconcile paper records with no real‑time data or reporting tools.</p></div>
+    </div>
+  </div>
+</section>
+
+<svg class="seam seam-to-paper" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 L0,20 L60,10 L120,22 L180,8 L240,18 L300,12 L360,24 L420,10 L480,20 L540,6 L600,16 L660,22 L720,8 L780,18 L840,12 L900,24 L960,10 L1020,20 L1080,6 L1140,18 L1200,12 L1200,40 Z"/></svg>
+
+<!-- ============================= ACT 02 — PEOPLE ============================= -->
+<section class="digital-section" id="act-02">
+  <div class="wrap">
+    <div class="act-head reveal">
+      <span class="act-num">ACT 02</span>
+      <h2 class="act-title">It isn't just Bwalya</h2>
+    </div>
+    <p class="act-dek reveal">Every actor in the Cash for Work programme is fighting the same paper trail — from the field agent trying to prevent duplicate registrations, to the M&amp;E officer who can't get a national picture. Six personas, prioritised by how directly they touch the beneficiary experience, anchored the design.</p>
+
+    <p class="persona-tier-label reveal">Priority 1 — community level, daily contact</p>
+    <div class="persona-grid reveal">
+      <article class="persona-card">
+        <div class="persona-avatar">BM</div>
+        <h4>Bwalya Mulenga</h4>
+        <div class="persona-role">CFW Beneficiary</div>
+        <div class="persona-age">Age 34 · Subsistence farmer &amp; seasonal labourer</div>
+        <div class="persona-field"><div class="persona-field-label">Need</div><p>A reliable, transparent way to register, work, and get paid on time — without repeated travel or delay.</p></div>
+        <div class="persona-field"><div class="persona-field-label">Purpose</div><p>Earn K600/month to feed her family and pay school fees during the lean season.</p></div>
+      </article>
+      <article class="persona-card">
+        <div class="persona-avatar">JB</div>
+        <h4>Joseph Banda</h4>
+        <div class="persona-role">Registration Officer</div>
+        <div class="persona-age">Age 38 · CWAC member</div>
+        <div class="persona-field"><div class="persona-field-label">Need</div><p>A tamper‑proof registration process that prevents duplicate enrolment and inclusion errors.</p></div>
+        <div class="persona-field"><div class="persona-field-label">Purpose</div><p>Identify genuinely vulnerable households and ensure the programme reaches the right people.</p></div>
+      </article>
+      <article class="persona-card">
+        <div class="persona-avatar">MC</div>
+        <h4>Mutale Chanda</h4>
+        <div class="persona-role">Worksite Supervisor</div>
+        <div class="persona-age">Age 41 · WDC supervisor / community volunteer</div>
+        <div class="persona-field"><div class="persona-field-label">Need</div><p>A simple digital tool to record attendance accurately and submit reports without physical transport.</p></div>
+        <div class="persona-field"><div class="persona-field-label">Purpose</div><p>Ensure fair work allocation, eliminate ghost workers, and get reports processed faster.</p></div>
+      </article>
+    </div>
+
+    <p class="persona-tier-label reveal">Priority 2 &amp; 3 — programme delivery level</p>
+    <div class="persona-grid reveal">
+      <article class="persona-card">
+        <div class="persona-avatar">GM</div>
+        <h4>Grace Mumba</h4>
+        <div class="persona-role">Payment Processor · P2</div>
+        <div class="persona-age">Age 45 · Local Authority finance officer</div>
+        <div class="persona-field"><div class="persona-field-label">Need</div><p>Verified, digital expenditure data to calculate payroll without manual reconciliation.</p></div>
+        <div class="persona-field"><div class="persona-field-label">Purpose</div><p>Process payments accurately and quickly, eliminating cash leakage and fraud.</p></div>
+      </article>
+      <article class="persona-card">
+        <div class="persona-avatar">PT</div>
+        <h4>Patrick Tembo</h4>
+        <div class="persona-role">Works Quality Supervisor · P2</div>
+        <div class="persona-age">Age 50 · District engineering officer</div>
+        <div class="persona-field"><div class="persona-field-label">Need</div><p>Real‑time visibility into worksite progress and attendance across multiple sites.</p></div>
+        <div class="persona-field"><div class="persona-field-label">Purpose</div><p>Verify work quality and ensure public infrastructure outcomes are actually met.</p></div>
+      </article>
+      <article class="persona-card">
+        <div class="persona-avatar">MP</div>
+        <h4>Mary Phiri</h4>
+        <div class="persona-role">Program Monitor · P3</div>
+        <div class="persona-age">Age 42 · MLGRD M&amp;E officer</div>
+        <div class="persona-field"><div class="persona-field-label">Need</div><p>Dashboards with real‑time district‑level data on enrolment, attendance, and payments.</p></div>
+        <div class="persona-field"><div class="persona-field-label">Purpose</div><p>Track programme performance nationally and report to Cabinet‑level stakeholders.</p></div>
+      </article>
+    </div>
+
+    <p class="persona-tier-label reveal">Stakeholder ecosystem — 10 actors, one solution</p>
+    <div class="stake-grid reveal">
+      <div class="stake-group"><h5>Government</h5><ul><li>MLGRD (lead agency)</li><li>MCDSS (social protection)</li><li>Local Authorities (district)</li></ul></div>
+      <div class="stake-group"><h5>Community</h5><ul><li>WDCs — ward supervision</li><li>CWACs — field agents</li></ul></div>
+      <div class="stake-group"><h5>Digital infrastructure</h5><ul><li>SMART Zambia Institute (GSB)</li><li>MOSIP platform</li></ul></div>
+      <div class="stake-group"><h5>Mobile money</h5><ul><li>MTN Zambia</li><li>Airtel Zambia</li><li>Zamtel</li></ul></div>
+      <div class="stake-group"><h5>Payment orchestration</h5><ul><li>CDPI / OpenG2P</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<svg class="seam seam-to-parchment" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 L0,18 L40,24 L80,10 L120,22 L160,8 L200,20 L240,6 L280,18 L320,12 L360,24 L400,10 L440,20 L480,6 L520,16 L560,22 L600,8 L640,18 L680,12 L720,24 L760,10 L800,20 L840,6 L880,18 L920,12 L960,22 L1000,8 L1040,18 L1080,12 L1120,22 L1160,10 L1200,18 L1200,40 Z"/></svg>
+
+<!-- ============================= ACT 03 — SOLUTION ============================= -->
+<section class="paper-section" id="act-03">
+  <div class="wrap">
+    <div class="act-head reveal">
+      <span class="act-num">ACT 03</span>
+      <h2 class="act-title">Bwalya's new journey</h2>
+    </div>
+    <p class="act-dek reveal">Seven pain points, seven digital fixes — each mapped to a specific GovStack building block, not a generic promise of "going digital."</p>
+
+    <div class="compare-table reveal">
+      <div class="compare-row head"><div>Stage</div><div>As‑is</div><div>To‑be</div><div>Building block</div></div>
+      <div class="compare-row"><div class="compare-stage">Awareness</div><div class="compare-bad">Word of mouth only</div><div class="compare-good">Proactive SMS/USSD from Social Registry, in local languages</div><div><span class="tag-bb">Messaging</span></div></div>
+      <div class="compare-row"><div class="compare-stage">Registration</div><div class="compare-bad">Paper forms, queues, duplicates</div><div class="compare-good">OpenG2P tablet, MOSIP biometric capture, automatic deduplication</div><div><span class="tag-bb">Registration + Identity</span></div></div>
+      <div class="compare-row"><div class="compare-stage">Eligibility</div><div class="compare-bad">Manual exclusion check, days</div><div class="compare-good">Instant GSB cross‑check against PBMS &amp; Social Registry</div><div><span class="tag-bb">Digital Registries</span></div></div>
+      <div class="compare-row"><div class="compare-stage">Attendance</div><div class="compare-bad">Paper sign‑in, ghost workers</div><div class="compare-good">Biometric + GPS check‑in via ODK Collect, offline‑capable</div><div><span class="tag-bb">Workflow</span></div></div>
+      <div class="compare-row"><div class="compare-stage">Reporting</div><div class="compare-bad">Paper returns, physically transported</div><div class="compare-good">Auto‑generated dashboards, real‑time, zero paper transport</div><div><span class="tag-bb">Workflow + Messaging</span></div></div>
+      <div class="compare-row"><div class="compare-stage">Payment</div><div class="compare-bad">Cash pay point, weeks of delay</div><div class="compare-good">K600 to mobile money within 48 hours via G2P Bridge</div><div><span class="tag-bb">Payments</span></div></div>
+      <div class="compare-row"><div class="compare-stage">Grievance</div><div class="compare-bad">In person only, complaints lost</div><div class="compare-good">USSD *123# with automatic case tracking</div><div><span class="tag-bb">Messaging + Workflow</span></div></div>
+    </div>
+
+    <p class="lede reveal" style="margin-top:34px; font-family: var(--f-display); font-style: italic; font-size: 1.25rem; color: var(--ink);">Registered once. Worked ten days. Paid within 48 hours. No repeated trips, no lost paperwork — dignity preserved.</p>
+
+    <h3 class="reveal" style="font-size:1.1rem; margin-top:50px;">Wireframe flow — nine screens, one registration journey</h3>
+    <p class="lede reveal" style="font-size:0.98rem; margin-top:8px;">Mid‑fidelity prototype built in Figma, following the happy path from consent to submission, plus a rejection path with a specific, human‑readable reason.</p>
+
+    <div class="flow-strip reveal" role="list" aria-label="Nine wireframe screens">
+      <div class="phone" role="listitem"><div class="num">01</div><div class="screen"><div class="bar w60"></div><div class="bar w80"></div><div class="bar w40"></div><div class="cta"></div></div><div class="phone-label">Consent</div><div class="phone-bb">Consent BB</div></div>
+      <div class="phone" role="listitem"><div class="num">02</div><div class="screen"><div class="bar w80"></div><div class="bar w60"></div><div class="bar w60"></div><div class="cta"></div></div><div class="phone-label">Personal information</div><div class="phone-bb">Registration BB</div></div>
+      <div class="phone" role="listitem"><div class="num">03</div><div class="screen"><div class="bar w40"></div><div class="bar w80"></div><div class="bar w60"></div><div class="cta"></div></div><div class="phone-label">Payment details</div><div class="phone-bb">Payments BB</div></div>
+      <div class="phone" role="listitem"><div class="num">04</div><div class="screen"><div class="bar w60"></div><div class="bar w40"></div><div class="bar w80"></div><div class="cta"></div></div><div class="phone-label">Location &amp; household</div><div class="phone-bb">Digital Registries</div></div>
+      <div class="phone" role="listitem"><div class="num">05</div><div class="screen"><div class="bar w80"></div><div class="bar w60"></div><div class="bar w40"></div><div class="cta"></div></div><div class="phone-label">Biometric capture</div><div class="phone-bb">Identity BB</div></div>
+      <div class="phone" role="listitem"><div class="num">06</div><div class="screen"><div class="bar w60"></div><div class="bar w60"></div><div class="bar w60"></div><div class="cta"></div></div><div class="phone-label">Checking eligibility</div><div class="phone-bb">Workflow BB</div></div>
+      <div class="phone" role="listitem"><div class="num">07</div><div class="screen"><div class="bar w80"></div><div class="bar w40"></div><div class="bar w60"></div><div class="cta"></div></div><div class="phone-label">Eligible / Not eligible</div><div class="phone-bb">Registration BB</div></div>
+      <div class="phone" role="listitem"><div class="num">08</div><div class="screen"><div class="bar w60"></div><div class="bar w80"></div><div class="bar w40"></div><div class="cta"></div></div><div class="phone-label">Check your answers</div><div class="phone-bb">Workflow BB</div></div>
+      <div class="phone" role="listitem"><div class="num">09</div><div class="screen"><div class="bar w40"></div><div class="bar w60"></div><div class="bar w80"></div><div class="cta"></div></div><div class="phone-label">Submit application</div><div class="phone-bb">Workflow BB</div></div>
+    </div>
+    <p class="path-note reveal">Happy path: Consent → Personal Info → Payment → Location → Biometric → Checking Eligibility → Eligible → Check Answers → Submit.</p>
+    <p class="path-note rej reveal">Rejection path: …Checking Eligibility → <em>Not Eligible</em> (specific reason shown, e.g. "currently enrolled in SCT, DECT, or CDF") → Exit application.</p>
+
+    <h3 class="reveal" style="font-size:1.1rem; margin-top:50px;">Designed for the field, not the office</h3>
+    <div class="principle-grid reveal">
+      <div class="principle"><h5>Mobile‑first</h5><p>All nine screens designed for field‑agent tablets and beneficiary phones alike.</p></div>
+      <div class="principle"><h5>Low‑literacy friendly</h5><p>Large touch targets, minimal text per screen — the field agent reads questions aloud and enters data.</p></div>
+      <div class="principle"><h5>Multilingual by design</h5><p>Language toggle planned for Bemba, Nyanja, and Tonga alongside English.</p></div>
+      <div class="principle"><h5>Step‑by‑step progression</h5><p>Clear Continue / Back navigation, so users always know where they are.</p></div>
+      <div class="principle"><h5>Visible error handling</h5><p>Two eligibility outcomes with specific rejection reasons; biometric capture shows retry status.</p></div>
+      <div class="principle"><h5>USSD fallback</h5><p>Critical interactions — including grievances — remain reachable on any phone via *123#.</p></div>
+    </div>
+  </div>
+</section>
+
+<svg class="seam seam-to-soil" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 L0,20 L60,10 L120,22 L180,8 L240,18 L300,12 L360,24 L420,10 L480,20 L540,6 L600,16 L660,22 L720,8 L780,18 L840,12 L900,24 L960,10 L1020,20 L1080,6 L1140,18 L1200,12 L1200,40 Z"/></svg>
+
+<!-- ============================= ACT 04 — BUILD ============================= -->
+<section class="soil-section" id="act-04">
+  <div class="wrap">
+    <div class="act-head reveal">
+      <span class="act-num">ACT 04</span>
+      <h2 class="act-title">How we built it</h2>
+    </div>
+    <p class="act-dek reveal">From service blueprint to a working BPMN process and a functioning form on Liquio — this is where the design meets GovStack's building blocks and Zambia's real DPI stack.</p>
+    <span class="role-note reveal">Presenter for this section &amp; safeguards — Fanamby Randriamahenintsoa</span>
+
+    <h3 class="reveal" style="font-size:1.1rem; margin-top:44px; color:var(--cream);">Service architecture — from beneficiary to infrastructure</h3>
+    <div class="arch-stack reveal">
+      <div class="arch-layer">
+        <div class="arch-layer-label">Human layer — stakeholders</div>
+        <div class="arch-layer-items">Applicant (Beneficiary) · Field Agent (CWAC/WDC) · Supervisor (Worksites) · Finance Officer (Local Authority) · Program Monitor (MLGRD)</div>
+      </div>
+      <div class="arch-layer">
+        <div class="arch-layer-label">Operational layer — processes &amp; roles</div>
+        <div class="arch-layer-items"><b>01</b> Beneficiary registration &amp; eligibility · <b>02</b> Attendance tracking &amp; payroll · <b>03</b> Payment approval &amp; disbursement · <b>04</b> Grievance handling</div>
+      </div>
+      <div class="arch-layer">
+        <div class="arch-layer-label">Integration layer — APIs &amp; digital services</div>
+        <div class="arch-layer-items">Core APIs (registration, eligibility, attendance) · MOSIP biometric platform · G2P Bridge payment gateway · Government Service Bus · Information Mediator BB</div>
+      </div>
+      <div class="arch-layer">
+        <div class="arch-layer-label">Infrastructure foundation</div>
+        <div class="arch-layer-items">Government cloud platform · Mobile network infrastructure · Tablet devices · SMS gateway</div>
+      </div>
+    </div>
+
+    <h3 class="reveal" style="font-size:1.1rem; margin-top:52px; color:var(--cream);">Eight GovStack building blocks, each doing real work</h3>
+    <div class="bb-grid reveal">
+      <div class="bb-card"><div class="bb-name">Identity</div><div class="bb-desc">MOSIP biometric verification prevents duplicate and ghost beneficiaries.</div></div>
+      <div class="bb-card"><div class="bb-name">Registration</div><div class="bb-desc">OpenG2P captures and stores the authoritative beneficiary record.</div></div>
+      <div class="bb-card"><div class="bb-name">Digital Registries</div><div class="bb-desc">Real‑time cross‑check against the Social Registry and exclusion lists.</div></div>
+      <div class="bb-card"><div class="bb-name">Information Mediator</div><div class="bb-desc">Secure, logged data exchange between OpenG2P, PBMS, and GSB.</div></div>
+      <div class="bb-card"><div class="bb-name">Workflow</div><div class="bb-desc">Automates eligibility, payroll, and grievance routing end to end.</div></div>
+      <div class="bb-card"><div class="bb-name">Payments</div><div class="bb-desc">G2P Bridge disburses to MTN, Airtel, or Zamtel mobile money.</div></div>
+      <div class="bb-card"><div class="bb-name">Messaging</div><div class="bb-desc">SMS/USSD notifications, confirmations, and grievance status updates.</div></div>
+      <div class="bb-card"><div class="bb-name">e‑Signature</div><div class="bb-desc">Consent and finance‑officer approvals tied to a verified digital identity.</div></div>
+    </div>
+
+    <h3 class="reveal" style="font-size:1.1rem; margin-top:52px; color:var(--cream);">BPMN process — eight steps, built on Liquio</h3>
+    <div class="bpmn-list reveal">
+      <div class="bpmn-step head"><div>#</div><div>Step</div><div>Task type</div><div>Connection</div></div>
+      <div class="bpmn-step"><div class="bpmn-n">1</div><div class="bpmn-name">Registration</div><div class="bpmn-type">User task</div><div class="bpmn-conn">Form submission triggers the process</div></div>
+      <div class="bpmn-step"><div class="bpmn-n">2</div><div class="bpmn-name">Biometric capture</div><div class="bpmn-type">Service task</div><div class="bpmn-conn">MOSIP captures fingerprint, auto after submission</div></div>
+      <div class="bpmn-step"><div class="bpmn-n">3</div><div class="bpmn-name">Eligibility check</div><div class="bpmn-type">Service task</div><div class="bpmn-conn">GSB cross‑check — approved continues, rejected → SMS</div></div>
+      <div class="bpmn-step"><div class="bpmn-n">4</div><div class="bpmn-name">Work assignment</div><div class="bpmn-type">Service task</div><div class="bpmn-conn">OpenG2P assigns nearest worksite, SMS sent</div></div>
+      <div class="bpmn-step"><div class="bpmn-n">5</div><div class="bpmn-name">Attendance</div><div class="bpmn-type">User task</div><div class="bpmn-conn">Supervisor records biometric check‑in via ODK</div></div>
+      <div class="bpmn-step"><div class="bpmn-n">6</div><div class="bpmn-name">Payroll &amp; approval</div><div class="bpmn-type">Service + user</div><div class="bpmn-conn">Auto payroll, Finance Officer approves</div></div>
+      <div class="bpmn-step"><div class="bpmn-n">7</div><div class="bpmn-name">Mobile money payment</div><div class="bpmn-type">Service task</div><div class="bpmn-conn">G2P Bridge disburses K600, SMS receipt sent</div></div>
+      <div class="bpmn-step"><div class="bpmn-n">8</div><div class="bpmn-name">Grievance</div><div class="bpmn-type">User task</div><div class="bpmn-conn">Runs as a parallel subprocess via USSD/SMS</div></div>
+    </div>
+    <p class="footer-note reveal" style="margin-top:14px;">Error handling added after mentor review: biometric failure → re‑capture · eligibility rejection → SMS with reason and grievance link · payment failure → retry with escalation.</p>
+
+    <h3 class="reveal" style="font-size:1.1rem; margin-top:52px; color:var(--cream);">The Liquio form — 12 fields, four sections</h3>
+    <div class="reveal" style="background: var(--soil-2); border:1px solid var(--soil-line); padding: 22px 26px;">
+      <div class="form-section" style="margin-top:0; padding-top:0;">
+        <h5 style="border-top:none; padding-top:0; color: var(--leaf);">Personal information</h5>
+        <div class="field-row" style="color:var(--cream-soft);"><div class="field-name" style="color:var(--cream);">Full name</div><div class="field-var">fullNameTextString</div><div class="field-purpose">Identity per NRC</div></div>
+        <div class="field-row" style="color:var(--cream-soft);"><div class="field-name" style="color:var(--cream);">NRC number</div><div class="field-var">nrcNumberTextString</div><div class="field-purpose">MOSIP + GSB eligibility</div></div>
+        <div class="field-row" style="color:var(--cream-soft);"><div class="field-name" style="color:var(--cream);">Date of birth</div><div class="field-var">dateOfBirthDate</div><div class="field-purpose">Age verification</div></div>
+        <div class="field-row" style="color:var(--cream-soft);"><div class="field-name" style="color:var(--cream);">Gender</div><div class="field-var">genderChoiceRadioGroup</div><div class="field-purpose">Programme monitoring</div></div>
+      </div>
+      <div class="form-section">
+        <h5 style="color: var(--leaf);">Payment details</h5>
+        <div class="field-row" style="color:var(--cream-soft);"><div class="field-name" style="color:var(--cream);">Mobile money provider</div><div class="field-var">mobileMoneyProviderChoiceRadioGroup</div><div class="field-purpose">G2P Bridge routing</div></div>
+        <div class="field-row" style="color:var(--cream-soft);"><div class="field-name" style="color:var(--cream);">Mobile money number</div><div class="field-var">mobileMoneyNumberNumber</div><div class="field-purpose">K600 wallet</div></div>
+      </div>
+      <div class="form-section">
+        <h5 style="color: var(--leaf);">Location &amp; household</h5>
+        <div class="field-row" style="color:var(--cream-soft);"><div class="field-name" style="color:var(--cream);">District</div><div class="field-var">districtTextString</div><div class="field-purpose">Worksite jurisdiction</div></div>
+        <div class="field-row" style="color:var(--cream-soft);"><div class="field-name" style="color:var(--cream);">Ward</div><div class="field-var">wardTextString</div><div class="field-purpose">WDC/CWAC linkage</div></div>
+        <div class="field-row" style="color:var(--cream-soft);"><div class="field-name" style="color:var(--cream);">Community/village</div><div class="field-var">villageNameTextString</div><div class="field-purpose">Proximity matching</div></div>
+        <div class="field-row" style="color:var(--cream-soft);"><div class="field-name" style="color:var(--cream);">Household size</div><div class="field-var">peopleInHouseholdTextString</div><div class="field-purpose">Vulnerability targeting</div></div>
+      </div>
+      <div class="form-section">
+        <h5 style="color: var(--leaf);">Consent &amp; declaration</h5>
+        <div class="field-row" style="color:var(--cream-soft);"><div class="field-name" style="color:var(--cream);">Consent to data sharing</div><div class="field-var">consentMultipleChoiceCheckboxGroup</div><div class="field-purpose">Data Protection Act 2021</div></div>
+        <div class="field-row" style="color:var(--cream-soft);"><div class="field-name" style="color:var(--cream);">Non‑participation declaration</div><div class="field-var">to be implemented</div><div class="field-purpose">Exclusion‑list support</div></div>
+      </div>
+    </div>
+
+    <h3 class="reveal" style="font-size:1.1rem; margin-top:52px; color:var(--cream);">Designed for reuse, not just for CFW</h3>
+    <div class="bb-grid reveal">
+      <div class="bb-card"><div class="bb-name">NRC number</div><div class="bb-desc">Captured once, consumed by MOSIP, GSB, and OpenG2P — no re‑entry across three systems.</div></div>
+      <div class="bb-card"><div class="bb-name">Mobile money snippet</div><div class="bb-desc">Provider + number structured as a reusable component, embeddable in any G2P service.</div></div>
+      <div class="bb-card"><div class="bb-name">Consent checkbox</div><div class="bb-desc">Generic GovStack Consent BB pattern, reusable across any government digital service.</div></div>
+      <div class="bb-card"><div class="bb-name">District / ward fields</div><div class="bb-desc">Single source from a shared digital registry — central updates propagate everywhere.</div></div>
+    </div>
+
+    <h3 class="reveal" style="font-size:1.1rem; margin-top:52px; color:var(--cream);">Zambia's DPI stack, as mapped against UCL's DPI Map</h3>
+    <div class="dpi-scroll reveal">
+      <table class="dpi-table">
+        <thead><tr><th>Component</th><th>System</th><th>Status</th><th>Governing authority</th></tr></thead>
+        <tbody>
+          <tr><td>Data exchange</td><td>Government Service Bus (GSB)</td><td><span class="status-pill">Implemented</span></td><td>SMART Zambia Institute</td></tr>
+          <tr><td>Digital identity</td><td>MOSIP‑based ID / NRC / INRIS</td><td><span class="status-pill partial">Pilot + planned</span></td><td>Ministry of Home Affairs &amp; Internal Security</td></tr>
+          <tr><td>Digital payments</td><td>Mobile money (MTN, Airtel, Zamtel), G2P Bridge</td><td><span class="status-pill">Implemented</span></td><td>Bank of Zambia</td></tr>
+          <tr><td>Consent</td><td>OpenG2P consent module</td><td><span class="status-pill partial">Partial</span></td><td>Data Protection Commissioner</td></tr>
+          <tr><td>e‑Signature</td><td>eSignet (MOSIP‑based)</td><td><span class="status-pill partial">Planned</span></td><td>SMART Zambia Institute</td></tr>
+          <tr><td>e‑Government platform</td><td>Citizen Services Portal, OpenG2P</td><td><span class="status-pill">Implemented</span></td><td>SMART Zambia Institute</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="footer-note reveal" style="margin-top:10px;">Mapped against the DPI Map published by University College London — <a href="https://dpimap.org/data" style="color:var(--leaf);" target="_blank" rel="noopener">dpimap.org/data</a>.</p>
+  </div>
+</section>
+
+<!-- ============================= ACT 05 — SAFEGUARDS & VISION ============================= -->
+<section class="soil-section" id="act-05" style="padding-top: 8px;">
+  <div class="wrap">
+    <div class="act-head reveal">
+      <span class="act-num">ACT 05</span>
+      <h2 class="act-title">Safeguards, and the wider vision</h2>
+    </div>
+    <p class="act-dek reveal">Digitizing a G2P programme at this scale means naming the risks explicitly — and mapping every mitigation back to Zambian law.</p>
+    <span class="role-note reveal">Presenter for this section &amp; architecture — Fanamby Randriamahenintsoa</span>
+
+    <div class="safe-grid reveal">
+      <div class="safe-card">
+        <h4>Data exchange</h4>
+        <div class="safe-row"><div class="safe-row-label">Risk</div><p>Siloed systems, no interoperability between agencies.</p></div>
+        <div class="safe-row"><div class="safe-row-label">Mitigation</div><p>Expand the GSB mandate, adopt open exchange protocols, add an Information Mediator building block.</p></div>
+        <div class="safe-legal">Electronic Government Act 2021</div>
+      </div>
+      <div class="safe-card">
+        <h4>Digital identity</h4>
+        <div class="safe-row"><div class="safe-row-label">Risk</div><p>Rural citizens without an NRC risk exclusion from biometric enrolment.</p></div>
+        <div class="safe-row"><div class="safe-row-label">Mitigation</div><p>Mobile biometric units, community‑attestation fallback, a dedicated grievance path for biometric failure.</p></div>
+        <div class="safe-legal">National Registration Act · Data Protection Act 2021</div>
+      </div>
+      <div class="safe-card">
+        <h4>Payments</h4>
+        <div class="safe-row"><div class="safe-row-label">Risk</div><p>No G2P bulk‑payment directives; thin agent coverage in rural districts.</p></div>
+        <div class="safe-row"><div class="safe-row-label">Mitigation</div><p>A Bank of Zambia G2P directive, expanded mobile‑money agent networks, agent‑assisted cash‑out as fallback.</p></div>
+        <div class="safe-legal">National Payment Systems Act 2007</div>
+      </div>
+      <div class="safe-card">
+        <h4>Data protection &amp; consent</h4>
+        <div class="safe-row"><div class="safe-row-label">Risk</div><p>No specific biometric guidance for G2P; limited enforcement capacity in rural areas.</p></div>
+        <div class="safe-row"><div class="safe-row-label">Mitigation</div><p>Digital consent in OpenG2P, data minimisation, USSD‑based consent withdrawal, annual impact assessments.</p></div>
+        <div class="safe-legal">Data Protection Act No. 3 of 2021</div>
+      </div>
+      <div class="safe-card">
+        <h4>Cybersecurity</h4>
+        <div class="safe-row"><div class="safe-row-label">Risk</div><p>Vulnerabilities across the OpenG2P–MOSIP–bank integration surface.</p></div>
+        <div class="safe-row"><div class="safe-row-label">Mitigation</div><p>End‑to‑end encryption, multi‑factor authentication for finance staff, biannual penetration testing, an incident response team.</p></div>
+        <div class="safe-legal">Electronic Government Act 2021</div>
+      </div>
+      <div class="safe-card">
+        <h4>AI use</h4>
+        <div class="safe-row"><div class="safe-row-label">Risk</div><p>Any ML used for fraud detection or targeting could exclude vulnerable groups.</p></div>
+        <div class="safe-row"><div class="safe-row-label">Mitigation</div><p>Explainability standards, mandatory human‑in‑the‑loop review, and regular bias audits under an SZI AI governance framework.</p></div>
+        <div class="safe-legal">SZI AI governance framework (proposed)</div>
+      </div>
+    </div>
+
+    <h3 class="reveal" style="font-size:1.1rem; margin-top:60px; color:var(--cream);">The digital resilience cycle</h3>
+    <p class="lede reveal" style="color: var(--cream-soft); margin-top:8px;">Cash for Work doesn't stand alone. Across the four services Group 23 catalogued, it forms one link in a chain that carries a citizen from disaster through to recovery.</p>
+    <div class="cycle-wrap reveal">
+      <div class="cycle-card"><div class="cycle-stage-n">STAGE 1 — IDENTITY</div><h5>Digital Civil Registration &amp; Recovery</h5><p>A flood destroys a citizen's home and papers. Biometric recovery instantly restores their identity, unlocking every other form of aid.</p></div>
+      <div class="cycle-card"><div class="cycle-stage-n">STAGE 2 — SURVIVAL</div><h5>Digitized Disaster Relief Assistance</h5><p>Now back in the system, DMMU geo‑targets them for immediate food and shelter — reaching the right people, not ghost beneficiaries.</p></div>
+      <div class="cycle-card"><div class="cycle-stage-n">STAGE 3 — INCOME</div><h5>Cash for Work</h5><p>Cash for Work hires them to repair damaged infrastructure, paying digitally via mobile money — cash re‑enters the local economy immediately.</p></div>
+      <div class="cycle-card"><div class="cycle-stage-n">STAGE 4 — FOOD SECURITY</div><h5>FISP e‑Voucher</h5><p>Wages earned become a subsidised e‑voucher for seed and fertiliser, securing food production for the next season.</p></div>
+    </div>
+
+    <p class="closing-line reveal">Identity → Alive → Income → Food security. <b>1.5 million citizens, 116 districts today</b> — architecture built to be reusable for any G2P programme tomorrow.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="eyebrow" style="color:var(--leaf);">Explore the work</div>
+        <div class="footer-links" style="margin-top:14px;">
+          <a href="https://www.figma.com/design/Oqg2Yjd9I6AuE1lW1kzPqv/Group-23-Wireframing-Kit" target="_blank" rel="noopener">↗ Figma prototype — Group 23 Wireframing Kit</a>
+          <a href="https://admin.liquio.assembly.govstack.global/workflow/988516" target="_blank" rel="noopener">↗ Liquio — CFW BPMN &amp; form implementation</a>
+          <a href="https://www.govstack.global/" target="_blank" rel="noopener">↗ GovStack Global</a>
+        </div>
+        <p class="footer-note">Case study built from Group 23's full Weeks 1–5 submissions and final pitch for the GovStack Women in GovTech Challenge 2026.</p>
+      </div>
+      <div>
+        <div class="eyebrow" style="color:var(--leaf);">Fanamby Randriamahenintsoa</div>
+        <div class="footer-links" style="margin-top:14px;">
+          <a href="https://datascienceportfol.io/fanambyrandri" target="_blank" rel="noopener">↗ Portfolio — datascienceportfol.io/fanambyrandri</a>
+          <a href="https://www.linkedin.com/in/fanamby-randri/" target="_blank" rel="noopener">↗ LinkedIn</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-credit">
+      <span>GovStack Women in GovTech Challenge 2026 · Group 23</span>
+      <span>Zambia · Revised Cash for Work programme</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
