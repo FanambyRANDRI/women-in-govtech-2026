@@ -206,7 +206,6 @@ export const streams = [
 
 // External references, each opened and checked against what the page cites it for.
 export const src = {
-  pay: { href: "https://www.lusakatimes.com/2026/07/16/k1-2-million-cfw-funds-disbursed-in-lundazi/", title: "K1.2 million CfW funds disbursed in Lundazi", by: "Lusaka Times, 2026", used: "ZMW 600 for 10 days of community work" },
   scale: { href: "https://znbc.co.zm/?p=9656", title: "Cabinet expands Cash for Work programme", by: "ZNBC, December 2025", used: "expansion from 87 to all 116 districts" },
   momentum: { href: "https://www.codevelop.fund/zambia", title: "Zambia: eKYC, identity and G2P payments", by: "Co-Develop", used: "OpenG2P rollout and MOSIP-based eKYC used for drought relief" },
   specs: { href: "https://specs.govstack.global/technical-specifications/building-blocks", title: "GovStack building block specifications", by: "GovStack", used: "the building blocks named in the solution" },

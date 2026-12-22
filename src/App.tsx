@@ -101,9 +101,9 @@ function Hero() {
                 Redesigning Zambia's Cash for Work programme as <span className="text-lilac">digital public infrastructure</span>
               </h1>
               <p className="max-w-[58ch] text-lg leading-relaxed text-background/75 lg:text-[clamp(1rem,2.2vh,1.25rem)]">
-                Cash for Work is the Zambian government's drought-response programme: a temporary income for the most vulnerable people doing community
-                work, <a href={c.src.pay.href} target="_blank" rel="noopener" className="text-inherit decoration-background/40">ZMW 60 a day for 10 working days a month</a>. It runs on paper; our team redesigned it as a digital service.{" "}
-                <span className="text-background">I led the development side: the BPMN process model and the application form on Liquio.</span>
+                <a href={c.src.scale.href} target="_blank" rel="noopener" className="text-inherit decoration-background/40">Cash for Work</a> is the Zambian government's drought-response programme: a temporary income for the most vulnerable people doing community
+                work, ZMW 60 a day for 10 working days a month. It runs on paper; our team redesigned it as a digital service.{" "}
+                <span className="text-background">I led the development side: the BPMN process model and the application form on <a href={c.src.liquio.href} target="_blank" rel="noopener" className="text-inherit decoration-background/40">Liquio</a>.</span>
               </p>
               <div className="mt-8 flex flex-wrap gap-3 lg:mt-[4vh]">
                 <Button asChild size="lg" className="h-12 bg-background px-6 text-base text-foreground no-underline hover:bg-accent">
