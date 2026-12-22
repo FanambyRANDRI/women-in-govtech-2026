@@ -4,3 +4,7 @@ This is our group's case study page. It covers the work in the **GovStack Women 
 
 View the project [[here](https://fanambyrandri.github.io/women-in-govtech-2026/)]
 
+
+## License
+
+© 2026 Fanamby Randriamahenintsoa. All rights reserved. This is not open-source software: see [LICENSE](LICENSE). Team illustrations, the emblem, wireframes and prototype screens belong to Group 23.
